@@ -1,3 +1,5 @@
+# Stable integration branches
+
 I curate the following stable integration branches, primarily for my own needs.  They are stable in the sense that I consider them strictly more stable than `dev` or a release branch for use with AArch64 (ARM64) and possibly AArch32 (ARM), i.e. they fix known bugs and do not introduce new bugs.  They are integration branches in that they integrate changes that are queued for integration upstream.
 
 ### droe/2.1.4+fixes (last updated 2025-12-20)
