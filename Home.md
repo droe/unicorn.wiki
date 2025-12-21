@@ -2,6 +2,8 @@
 
 I curate the following stable integration branches, primarily for my own needs.  They are stable in the sense that I consider them strictly more stable than `dev` or a release branch for use with AArch64 (ARM64) and possibly AArch32 (ARM), i.e. they fix known bugs and do not introduce new bugs.  They are integration branches in that they integrate changes that are queued for integration upstream.
 
+Contrary to upstream, I use a rebase-centric model (no squashing, no merging), and will edit git history when needed.  Commit hashes beyond the branch point can change at any time, for instance when I replace an older version of a change with a newer version of a change.
+
 ### `droe/2.1.4+fixes` (last updated 2025-12-20)
 
 `dev` after the 2.1.4 release, the rust split and the arm32 insn hooking ([260e551](https://github.com/unicorn-engine/unicorn/commit/260e551)), plus the following:
