@@ -4,7 +4,7 @@ I curate the following stable integration branches, primarily for my own needs. 
 
 ### `droe/2.1.4+fixes` (last updated 2025-12-20)
 
-`dev` after the 2.1.4 release, the rust split and the arm32 insn hooking (260e551), plus the following:
+`dev` after the 2.1.4 release, the rust split and the arm32 insn hooking ([260e551](https://github.com/unicorn-engine/unicorn/commit/260e551)), plus the following:
 
 -   [unicorn-engine/unicorn#2262](https://github.com/unicorn-engine/unicorn/pull/2262) arm64: Add PAuth helpers for signing, stripping and authentication of pointers
 -   [unicorn-engine/unicorn#2275](https://github.com/unicorn-engine/unicorn/issues/2275) AArch64: ldraa/ldrab use wrong pointer authentication diversifier
